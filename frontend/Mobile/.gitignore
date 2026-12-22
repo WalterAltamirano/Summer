@@ -1,0 +1,9 @@
+.expo/
+node_modules/
+.vscode/
+npm-debug.log*
+*.tsbuildinfo
+.env
+/build/
+android/.gradle/
+*.log
